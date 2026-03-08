@@ -1,73 +1,38 @@
-# React + TypeScript + Vite
+# ⚔️ QuestLog Pro: Slay Your Chores, Level Your Life
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**I got tired of boring to-do lists that felt like work.** So, I built a world where finishing your laundry feels like slaying a dragon. 
 
-Currently, two official plugins are available:
+**QuestLog Pro** isn't just a productivity app; it’s an RPG engine for your real life. Using "vibe coding" and a cyber-fantasy aesthetic, I’ve turned procrastination into a monster-slaying adventure. If you complete your tasks, you get the gold and the glory. If you don't? Well, the monsters bite back.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🕹️ Why I Built This
+Most task managers are just lists of things you’re dreading. **QuestLog** flips the script by giving you a reason to actually *want* to check things off:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **The "Juice":** Every click triggers pixel-explosions, "Cha-ching" sounds, and sassy feedback from a grumpy AI merchant.
+* **The Stakes:** High-priority tasks are "Dragons." If you ignore them, your character actually loses health. 
+* **The Rewards:** You earn gold to spend in a Bazaar on items that actually change how the game (and your day) works.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📜 What’s Under the Hood?
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🏛️ The Eternal Codex (Fixed Routines)
+This is your master scroll. It’s for the stuff that defines who you are—your daily rituals. Unlike other apps where routines "vanish," the Codex keeps your schedule fixed forever across the realm. You can modify a specific day without ruining your "Eternal" schedule.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 🛡️ The Bounty Board (Daily Quests)
+For the one-off chaos of life. Whether it’s a "Tier I: Nuisance" like checking email or a "Tier III: Boss Fight" like a major project, every bounty comes with a monster attached.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🧪 The Tech (The Alchemist’s Table)
+* **React & Tailwind CSS:** For that neon-purple, glassmorphism aesthetic.
+* **Supabase:** The high-powered engine handling the database, auth, and real-time updates.
+* **Framer Motion:** Because if the UI doesn't feel "bouncy" and alive, it’s not a game.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚡ How to Use It
+1. **Define Your Rituals:** Set your daily routine in the Eternal Codex.
+2. **Accept Bounties:** Add your one-off tasks and pick their threat level.
+3. **Slay & Earn:** Complete tasks to earn XP and Gold.
+4. **Visit the Bazaar:** Buy gear to boost your stats and protect your HP.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
