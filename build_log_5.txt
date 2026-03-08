@@ -1,0 +1,9 @@
+
+> procrastination-rpg@0.0.0 build
+> tsc -b && vite build
+
+tsconfig.app.json(26,5): error TS5023: Unknown compiler option 'erasableSyntaxOnly'.
+tsconfig.app.json(28,5): error TS5023: Unknown compiler option 'noUncheckedSideEffectImports'.
+tsconfig.node.json(3,15): error TS6046: Argument for '--target' option must be: 'es3', 'es5', 'es6', 'es2015', 'es2016', 'es2017', 'es2018', 'es2019', 'es2020', 'es2021', 'es2022', 'esnext'.
+tsconfig.node.json(22,5): error TS5023: Unknown compiler option 'erasableSyntaxOnly'.
+tsconfig.node.json(24,5): error TS5023: Unknown compiler option 'noUncheckedSideEffectImports'.
